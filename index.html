@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAVAN KUMAR - MASTER GRAPHIC DESIGNER</title>
+    <link rel="stylesheet" href="">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        section {
+            padding: 80px 5%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #ff4d94, #ff9a8b);
+            border-radius: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://static.vecteezy.com/system/resources/previews/035/576/414/large_2x/ai-generated-of-a-corporate-building-with-a-glass-facade-at-sunset-generative-ai-photo.jpeg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 5.5s ease forwards 1s;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            color: #fff;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Introduction Section */
+        .intro {
+            background-color: #fff;
+
+
+        }
+
+        .intro-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .intro-text {
+            flex: 1;
+            min-width: 300px;
+            padding: 30px;
+            border: 2px solid #ff4d94;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .intro-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .intro-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+
+
+        }
+
+        .intro-image img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Education Section */
+        .education {
+            background-color: #f9f9f9;
+        }
+
+        .education-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .education-item {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            border-radius: 50px;
+            padding: 30px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateX(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .education-item.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .education-item:nth-child(2) {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fbc2eb 100%);
+        }
+
+        .education-item:nth-child(3) {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+
+        .education-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .education-icon i {
+            font-size: 2.5rem;
+            color: #ff4d94;
+        }
+
+        .education-item p {
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Skills Section */
+        .skills {
+            background-color: #fff;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 100px;
+        }
+
+        .skill {
+            text-align: center;
+            opacity: 0;
+            transform: translateX(100px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .skill.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .skill-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-circle i {
+            font-size: 3rem;
+            color: #fff;
+        }
+
+        .skill h3 {
+            font-size: 1.3rem;
+            color: #333;
+        }
+
+        /* Projects Section */
+        .projects {
+            background-color: #f9f9f9;
+        }
+
+        .projects-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .project-card {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateX(50px);
+            transition: opacity 0.9s ease, transform 0.8s ease;
+        }
+
+        .project-card.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .project-image {
+            height: 200px;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .project-image i {
+            font-size: 4rem;
+
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 268px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .intro-content,
+            .education-items,
+            .skills-container,
+            .projects-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .education-item,
+            .project-card {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'M PAVAN KUMAR</h1>
+            <h2>MASTER GRAPHIC DESIGNER</h2>
+            <p>Motivated and detail-oriented Computer Science undergraduate with strong
+                programming and problem-solving skills. Seeking an opportunity to apply my
+                technical expertise and passion for software development in a challenging
+                and growth-oriented environment, where I can contribute to innovative
+                projects and continue learning cutting-edge technologies
+            <p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro" id="intro">
+        <div class="container">
+            <h2 class="section-title">Introduction</h2>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <p>First of all, thank you for giving me this opportunity to introduce myself. My name is PAVAN
+                        KUMAR. I am from Andhra Pradesh. I have completed my bachelor's degree from Kalasalingam
+                        Academy Research and Education. I belong to a nuclear family. My hobbies are playing cricket,
+                        listening music and playing volleyball. My strength are I am hard working person.</p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://thumbs.dreamstime.com/b/portrait-businessman-showing-pointing-hand-to-copy-space-side-away-hand-hip-concept-advertisement-product-introduce-140128227.jpg"
+                        alt="Person introducing themselves" style="width: 350px;height: 350px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-items">
+                <div class="education-item">
+                    
+                
+                <div class="education-item">
+                    <div class="education-icon">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/025/221/332/small/cartoon-student-cute-school-ai-generate-png.png"
+                            alt="School Icon" width="400px" height="100px">
+                    </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <p>B. Tech - Computer Science and Engineering (Data Science), Kalasalingam Academy of Research and
+                        Education | CGPA - 7.73/10.0 | 2022 - present KrishnanKovil, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <div class="skill-circle">
+                        <img src="https://static.vecteezy.com/system/resources/previews/044/764/384/non_2x/python-programing-language-icon-3d-rendering-illustration-png.png"
+                            style="width: 200px;height: 150px;">
+                    </div>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill">
+                    <div class="skill-circle">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy7c57F7YRKX7HTpIyEHRZ1GFztZg70FIvjw&s"
+                            style="width: 200px;height: 180px;">
+                    </div>
+                    <h3>HTML & CSS</h3>
+                </div>
+                <div class="skill">
+                    <div class="skill-circle">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA80TqCrkjHlRjY1y4U2J1xOEiNneUL_b3mw&s"
+                            style="width: 200px;height: 150px;">
+                    </div>
+                    <h3>Prototyping & Wireframing</h3>
+                </div>
+                <div class="skill">
+                    <div class="skill-circle">
+                        <img src="https://www.followdeh.com/assets/images/new/figma-landing.svg"
+                            style="width: 240px;height:160px;">
+                    </div>
+                    <h3>Figma</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                            <img src="https://thumbs.dreamstime.com/b/delivery-service-scooter-delivery-app-many-products-online-food-market-store-food-delivery-background-concept-copy-290872425.jpg"
+                                style="width: 400px;height:204px;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Food Delivery App</h3>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                            <img src="https://media.licdn.com/dms/image/v2/D4E12AQEkwSExq0u-1A/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1730113856721?e=2147483647&v=beta&t=gtqf67AHZvBeo8BMjTV6CGRiTnL9NZguc9owsAHjPxU"
+                                style="width: 400px;height: 204px;">
+
+                    </div>
+                    <div class="project-content">
+                        <h3>Crop Check App</h3>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                            <img src="https://media.istockphoto.com/id/1761638528/photo/education-technology-and-ai-artificial-intelligence-concept-women-use-laptops-learn-lessons.jpg?s=612x612&w=0&k=20&c=_RJ99yI3F8t2ahrHyoIABxAKkbqrbxy0E2nteBmcw5k="
+                                style="width: 400px;height:204px;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Education Learning Website</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Function to check if element is in viewport
+        function isInViewport(element) {
+            const rect = element.getBoundingClientRect();
+            return (
+                rect.top >= 0 &&
+                rect.left >= 0 &&
+                rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+            );
+        }
+
+        // Function to add visible class to elements when in viewport
+        function checkVisibility() {
+            const educationItems = document.querySelectorAll('.education-item');
+            const skills = document.querySelectorAll('.skill');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            educationItems.forEach(item => {
+                if (isInViewport(item)) {
+                    item.classList.add('visible');
+                }
+            });
+
+            skills.forEach(skill => {
+                if (isInViewport(skill)) {
+                    skill.classList.add('visible');
+                }
+            });
+
+            projectCards.forEach(card => {
+                if (isInViewport(card)) {
+                    card.classList.add('visible');
+                }
+            });
+        }
+
+        // Add event listeners
+        window.addEventListener('load', checkVisibility);
+        window.addEventListener('scroll', checkVisibility);
+    </script>
+</body>
+
+</html>
